@@ -1,0 +1,34 @@
+.glove {
+    width: 25%;
+    margin: 2.5%;
+}
+
+#glove2 {
+    transform: scaleX(-1);
+}
+
+#glove_div {
+    display: flex;
+    justify-content: center;
+}
+
+#settings {
+    display: flex;
+    justify-content: space-around;
+}
+
+.difficulty {
+    aspect-ratio: 3 / 1;
+    width: 10%;
+}
+
+#start_div {
+    display: flex;
+    justify-content: center;
+}
+
+#start {
+    margin-top: 2%;
+    aspect-ratio: 3 / 1;
+    width: 10%;  
+}
