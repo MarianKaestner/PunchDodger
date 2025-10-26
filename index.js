@@ -83,9 +83,9 @@ start_button.onclick = function(){
                 interval = setInterval(punch, 1000);
                 break;
         }
-        start_button.textContent = "Stop";
+        start_button.textContent = "Stopp";
     }
-    else if(start_button.textContent == "Stop"){
+    else if(start_button.textContent == "Stopp"){
         clearInterval(interval);
         interval = undefined;
         start_button.textContent = "Start";
