@@ -5,21 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PunchDodger</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
 </head>
 <body>
     <h1 style="text-align: center;">PunchDodger</h1>
     <div id="glove_div">
         <img src="assets/glove.png" alt="" class="glove" id="glove1">
+        <div id="settings">
+            <button class="difficulty" id="easy">Einfach</button>
+            <br>
+            <button class="difficulty" id="medium">Mittel</button>
+            <br>
+            <button class="difficulty" id="hard">Schwer</button>
+            <br>
+            <button id="start">Start</button>
+        </div>
         <img src="assets/glove.png" alt="" class="glove" id="glove2">
     </div>
-    <div id="settings">
-        <button class="difficulty">Einfach</button>
-        <button class="difficulty">Mittel</button>
-        <button class="difficulty">Schwer</button>
-    </div>
-    <div id="start_div">
-        <button id="start">Start</button>
-    </div>
-    
+    <script src="index.js"></script>
 </body>
 </html>

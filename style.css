@@ -1,10 +1,14 @@
-.glove {
-    width: 25%;
-    margin: 2.5%;
+body{
+    margin: 0;
 }
 
-#glove2 {
-    transform: scaleX(-1);
+h1 {
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 300%;
+    margin-top: 0
 }
 
 #glove_div {
@@ -12,23 +16,66 @@
     justify-content: center;
 }
 
+.glove {
+    width: 25%;
+}
+
+#glove1 {
+    transform: scale(0.5);
+}
+
+#glove2 {
+    transform: scaleX(-1) scale(0.5);
+}
+
 #settings {
     display: flex;
+    flex-direction: column;
     justify-content: space-around;
+    margin: 0 10% 0 10%;
+    width: 10%
 }
 
-.difficulty {
-    aspect-ratio: 3 / 1;
-    width: 10%;
+button {
+    aspect-ratio: 3/1;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 5px;
+    width: 100%;
 }
 
-#start_div {
-    display: flex;
-    justify-content: center;
+#easy {
+    background-color: hsl(92, 100%, 50%); 
 }
 
-#start {
-    margin-top: 2%;
-    aspect-ratio: 3 / 1;
-    width: 10%;  
+#easy:hover {
+    background-color: hsl(92, 100%, 45%);
+}
+
+#medium {
+    background-color: hsl(56, 100%, 50%);
+}
+
+#medium:hover {
+    background-color: hsl(56, 100%, 45%);
+}
+
+#hard {
+    background-color: hsl(0, 100%, 50%);
+}
+
+#hard:hover {
+    background-color: hsl(0, 100%, 45%);
+}
+
+@keyframes punch1 {
+  50% {transform: scale(1);}
+  100% {transform: scale(0.5);}
+}
+
+@keyframes punch2 {
+  0% {transform: scale(0.5) scaleX(-1);}
+  50% {transform: scale(1) scaleX(-1);}
+  100% {transform: scale(0.5) scaleX(-1);}
 }
